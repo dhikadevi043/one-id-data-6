@@ -1,0 +1,48 @@
+{
+  "title": "S1E6 - The Chef and the Chore Boy",
+  "description": "S1:E6 — Sanji dan kepala dapur, Zeff, melupakan perbedaan mereka demi menyelamatkan Zoro yang luka parah. Manusia Ikan kejam yang sedang menjalankan misi menimbulkan masalah.",
+  "tags": [
+    "Season 1",
+    "S1:E6"
+  ],
+  "sourceFile": "S01E006_THE CHEF AND THE CHORE BOY.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 568,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 718,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S1E6",
+  "createdAt": "2026-01-01T11:55:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
